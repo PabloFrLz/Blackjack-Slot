@@ -38,6 +38,19 @@
 
 
 
+## Interface da Aplicação
+
+![Tela do sistema 1](interface_da_aplicacao/img01.png)
+![Tela do sistema 2](interface_da_aplicacao/img02.png)
+![Tela do sistema 3](interface_da_aplicacao/img03.png)
+
+
+## Video da Aplicação
+
+[![Assista a demonstração](interface_da_aplicacao/thumbnail_video.jpg)](https://youtu.be/1phx2SY9tuc)
+
+
+
 ## Configurando Ambiente
 
 ### Pré-requisitos
@@ -108,14 +121,4 @@ mingw32-make clean
 ---
 
 
-## Interface da Aplicação
-
-![Tela do sistema 1](interface_da_aplicacao/img01.png)
-![Tela do sistema 2](interface_da_aplicacao/img02.png)
-![Tela do sistema 3](interface_da_aplicacao/img03.png)
-
-
-## Video da Aplicação
-
-[![Assista a demonstração](interface_da_aplicacao/thumbnail_video.jpg)](https://youtu.be/1phx2SY9tuc)
 
