@@ -1,15 +1,21 @@
 # BlackJack Slot v1.0.0.12
 **Software de jogo caça-níquel**  
-    Projeto de minha autoria onde mesclei a lógica do jogo Blackjack de cartas com Slot Machines. O projeto foi contruído 
-    em JavaFX e o padrão de projetos usado é o MVVM (Model-View-ViewModel).
+    Projeto de minha autoria onde mesclei a lógica do jogo Blackjack de cartas com Slot Machines. 
+    O projeto foi contruído em JavaFX e o padrão de projetos usado é o MVVM (Model-View-ViewModel).
+    Foi pensado pra rodar em máquinas físicas em centros comerciais.
 
 ### Como Jogar?
 
 
-    O jogo segue as regras básicas do Blackjack tradicional, onde o jogador recebe cartas e deve somá-las buscando alcançar o valor mais próximo possível do número 21.
-    Diferente do Blackjack tradicional onde você recebe duas cartas e pode solicitar mais à medida que o jogo avança, aqui você recebe imediatamente 3 cartas, e não é possível solicitar outras.
-    Há duas alavancas, uma para cada jogador. Quando puxadas vão gerar 3 cartas aleatórias para cada jogador que serão somadas e informadas na tela. O jogador que obter o valor mais próximo de 21 ganha a quantia total apostada.
-    Se o valor ultrapassar 21 o jogador perde. Se ambos os jogadores ultrapassarem 21, ou se houver empate, uma nova partida ocorrerá para definir o vencedor.
+    • O jogo segue as regras básicas do Blackjack tradicional, onde o jogador recebe cartas e deve
+    somá-las buscando alcançar o valor mais próximo possível do número 21.
+    • Diferente do Blackjack tradicional onde você recebe duas cartas e pode solicitar mais à medida
+    que o jogo avança, aqui você recebe imediatamente 3 cartas, e não é possível solicitar outras.
+    • Há duas alavancas, uma para cada jogador. Quando puxadas vão gerar 3 cartas aleatórias para cada 
+    jogador que serão somadas e informadas na tela. O jogador que obter o valor mais próximo de 21 
+    ganha a quantia total apostada.
+    • Se o valor ultrapassar 21 o jogador perde. Se ambos os jogadores ultrapassarem 21, ou se houver 
+    empate, uma nova partida ocorrerá para definir o vencedor.
 
 
 ### Valor das Cartas
@@ -17,15 +23,18 @@
     O valor das cartas é o mesmo do jogo clássico de cartas Blackjack, onde: 
        • Cartas de 2 a 10 possuem o valor informado, sem alteração.
        • Cartas K, Q e J possuem valor 10.
-       • Carta Ás possui valor variável, podendo assumir o valor 11 ou 1, conforme for mais vantajoso para o jogador.
+       • Carta Ás possui valor variável, podendo assumir o valor 11 ou 1, conforme for mais vantajoso
+         para o jogador.
 
 
 ### Faça sua Aposta
 
 
-    A aposta mínima é de $10. A máxima é de $499.998.
-    Cada jogador deve transferir via PIX com QRCode a quantia escolhida para iniciar a partida. **(NÃO IMPLEMENTADO AINDA)**
-    O jogador vencedor recebe a soma das duas apostas, subtraindo-se o percentual da máquina, fixado em 5%.
+    • A aposta mínima é de $10. A máxima é de $499.998.
+    • Cada jogador deve transferir via PIX com QRCode a quantia escolhida para iniciar a partida. 
+      **(NÃO IMPLEMENTADO AINDA)**
+    • O jogador vencedor recebe a soma das duas apostas, subtraindo-se o percentual da máquina, 
+      fixado em 5%.
 
 
 
@@ -104,4 +113,9 @@ mingw32-make clean
 ![Tela do sistema 1](interface_da_aplicacao/img01.png)
 ![Tela do sistema 2](interface_da_aplicacao/img02.png)
 ![Tela do sistema 3](interface_da_aplicacao/img03.png)
+
+
+## Video da Aplicação
+
+[![Assista a demonstração](interface_da_aplicacao/thumbnail_video.jpg)](https://youtu.be/1phx2SY9tuc)
 
